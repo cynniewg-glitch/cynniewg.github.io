@@ -37,6 +37,22 @@
       ]
     },
     {
+      "title": "Research Intern, Physical AI Lab",
+      "company": "Samsung SDS America",
+      "companyUrl": "https://www.samsungsds.com/us/",
+      "location": "Mountain View, CA",
+      "start": "2026-05-01",
+      "end": "2026-11-30",
+      "category": "industry",
+      "roleType": "research",
+      "summary": "Physical AI & humanoid robotics: real-to-sim evaluation of vision-language-action (VLA) policies.",
+      "highlights": [
+        "Led ReVeal (first author, under review at ICRA 2027), a real-to-sim framework that measures how reconstruction fidelity affects simulated evaluation of VLA policies.",
+        "Proposed two fidelity metrics and PGSR-D, a Gaussian-splatting reconstruction pipeline with monocular depth supervision.",
+        "Benchmarked GR00T, SmolVLA and π0.5 on 8 humanoid manipulation tasks across 8 scenes."
+      ]
+    },
+    {
       "title": "Robotics Software Engineer Intern",
       "company": "Johnson & Johnson",
       "companyUrl": "https://www.jnj.com",

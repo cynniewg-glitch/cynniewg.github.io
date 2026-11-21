@@ -88,5 +88,5 @@
     { "platform": "blog", "icon": "TbFileCv", "label": "CV", "color": "#e74c3c" }
   ],
 
-  "selectedPublicationIds": ["chi2026-guidelines", "chi2026-agentcoach", "chi2026-justshape"]
+  "selectedPublicationIds": ["arxiv2026-reveal", "chi2026-guidelines", "chi2026-agentcoach", "chi2026-justshape"]
 }
